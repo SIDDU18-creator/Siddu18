@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+    <link rel="stylesheet" href="logincss.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">naukri</a>
+    <nav class="navigation">
+      <a href="#">Jobs</a>
+      <a href="#">Companies</a>
+      <a href="#">Services</a>
+    </nav>
+    <a class="header-button login-link" href="#">Login</a>
+    <a class="header-button register-link" href="#">Register</a>
+  </header>
+  <main class="page">
+    <section class="benefits">
+      <h2>New to Naukri?</h2>
+      <ul>
+        <li>One click apply using your profile.</li>
+        <li>Get relevant job recommendations.</li>
+        <li>Showcase your profile to companies.</li>
+        <li>Know the status of your applications.</li>
+      </ul>
+      <a class="free-register" href="#">Register for Free</a>
+    </section>
+    <section class="login-card">
+      <h1>Login</h1>
+      <form>
+        <label for="email">Email ID / Username</label>
+        <input
+          id="email"
+          type="text"
+          placeholder="Enter Email ID / Username"
+        >
+        <label for="password">Password</label>
+        <input
+          id="password"
+          type="password"
+          placeholder="Enter Password"
+        >
+        <a class="forgot-link" href="#">Forgot Password?</a>
+        <button type="submit">Login</button>
+      </form>
+      <a class="otp-link" href="#">Use OTP to Login</a>
+      <p class="or-text">Or</p>
+      <button class="google-button" type="button">
+        Sign in with Google
+      </button>
+    </section>
+  </main>
+</body>
+</html>

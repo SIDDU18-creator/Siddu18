@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #183153;
+  background-color: #f7f8fa;
+}
+a {
+  text-decoration: none;
+}
+.topbar {
+  min-height: 75px;
+  padding: 0 8%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.Brand {
+  color: #2860f5;
+  font-size: 30px;
+  font-weight: bold;
+}
+.Navgations{
+  display: flex;
+  gap: 50px;
+  margin-right: auto;
+}
+.Navgations a {
+  color: #183153;
+}
+.header-button {
+  padding: 11px 22px;
+  border-radius: 24px;
+}
+.head_login{
+  color: #2860f5;
+  border: 1px solid #2860f5;
+}
+.head_register{
+  color: white;
+  background-color: #e93612;
+}
+.page {
+  min-height: calc(100vh - 75px);
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+.Benefits,
+.Login_card{
+  width: 450px;
+  min-height: 450px;
+  padding: 40px;
+  background-color: white;
+  box-shadow: 0 4px 18px #dce4ec;
+}
+.Benefits {
+  margin-top: 35px;
+}
+.Benefits h2 {
+  font-size: 21px;
+}
+.Benefits ul {
+  padding-left: 20px;
+  line-height: 2.5;
+}
+.Register{
+  display: block;
+  padding: 12px;
+  margin-top: 20px;
+  color: #2860f5;
+  text-align: center;
+  border: 1px solid #2860f5;
+}
+.Login_card h1 {
+  margin-top: 0;
+  font-size: 22px;
+}
+.Login_card label {
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 7px;
+  font-size: 14px;
+}
+.Login_card input {
+  width: 100%;
+  height: 42px;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  font-size: 14px;
+}
+.Forgot {
+  display: block;
+  margin: 10px 0 18px;
+  color: #2860f5;
+  text-align: right;
+  font-size: 13px;
+}
+.Login_card form button {
+  width: 100%;
+  height: 42px;
+  color: white;
+  background-color: #4b8fe0;
+  border: none;
+  font-size: 16px;
+}
+.OTP{
+  display: block;
+  margin-top: 18px;
+  color: #2860f5;
+  text-align: center;
+}
+.Or{
+  margin: 28px 0;
+  color: #888888;
+  text-align: center;
+}
+.Google{
+  width: 100%;
+  padding: 12px;
+  background-color: white;
+  border: 1px solid #dddddd;
+  border-radius: 24px;
+  font-size: 15px;
+}

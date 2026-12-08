@@ -1,0 +1,175 @@
+/* Apply these settings to every element */
+* {
+  box-sizing: border-box;
+}
+
+/* Style the whole page */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #183153;
+  background-color: #f7f8fa;
+}
+
+/* Remove underlines from links */
+a {
+  text-decoration: none;
+}
+
+/* The white bar at the top */
+.topbar {
+  min-height: 75px;
+  padding: 0 8%;
+  background-color: white;
+
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* The site name */
+.brand {
+  color: #2860f5;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* The Jobs, Companies, and Services links */
+.navigation {
+  display: flex;
+  gap: 30px;
+  margin-right: auto;
+}
+
+.navigation a {
+  color: #183153;
+}
+
+/* Login and Register buttons in the header */
+.header-button {
+  padding: 11px 22px;
+  border-radius: 24px;
+}
+
+.login-link {
+  color: #2860f5;
+  border: 1px solid #2860f5;
+}
+
+.register-link {
+  color: white;
+  background-color: #e93612;
+}
+
+/* The area containing both cards */
+.page {
+  min-height: calc(100vh - 75px);
+  padding: 60px 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Shared styles for both white cards */
+.benefits,
+.login-card {
+  width: 450px;
+  min-height: 450px;
+  padding: 40px;
+  background-color: white;
+  box-shadow: 0 4px 18px #dce4ec;
+}
+
+/* Move the left card down a little */
+.benefits {
+  margin-top: 35px;
+}
+
+/* Benefits heading */
+.benefits h2 {
+  font-size: 21px;
+}
+
+/* Benefits list */
+.benefits ul {
+  padding-left: 20px;
+  line-height: 2.5;
+}
+
+/* Register link inside the left card */
+.free-register {
+  display: block;
+  padding: 12px;
+  margin-top: 20px;
+  color: #2860f5;
+  text-align: center;
+  border: 1px solid #2860f5;
+}
+
+/* Login heading */
+.login-card h1 {
+  margin-top: 0;
+  font-size: 22px;
+}
+
+/* Form labels */
+.login-card label {
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 7px;
+  font-size: 14px;
+}
+
+/* Email and password fields */
+.login-card input {
+  width: 100%;
+  height: 42px;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  font-size: 14px;
+}
+
+/* Forgot password link */
+.forgot-link {
+  display: block;
+  margin: 10px 0 18px;
+  color: #2860f5;
+  text-align: right;
+  font-size: 13px;
+}
+
+/* Main Login button */
+.login-card form button {
+  width: 100%;
+  height: 42px;
+  color: white;
+  background-color: #4b8fe0;
+  border: none;
+  font-size: 16px;
+}
+
+/* OTP link */
+.otp-link {
+  display: block;
+  margin-top: 18px;
+  color: #2860f5;
+  text-align: center;
+}
+
+/* The Or text between sign-in options */
+.or-text {
+  margin: 28px 0;
+  color: #888888;
+  text-align: center;
+}
+
+/* Google sign-in button */
+.google-button {
+  width: 100%;
+  padding: 12px;
+  background-color: white;
+  border: 1px solid #dddddd;
+  border-radius: 24px;
+  font-size: 15px;
+}
