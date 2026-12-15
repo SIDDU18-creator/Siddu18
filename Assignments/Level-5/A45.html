@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Marksheet</title>
+</head>
+<body>
+  <div class="marksheet">
+    <div class="header">
+      <h1>Annual Examination Marksheet</h1>
+      <p>Academic Session: 2026–2027</p>
+    </div>
+    <div class="student-details">
+        <div><span class="label">Student Name:</span> Ananya Rao</div>
+        <div><span class="label">Roll Number:</span> 2026CSE042</div>
+        <div><span class="label">Class / Program:</span> B.Tech Computer Science - Sem V</div>
+        <div><span class="label">Date of Birth:</span> 14 Aug 2005</div>
+        <div><span class="label">Father's Name:</span> Suresh Rao</div>
+        <div><span class="label">Institution:</span> Vignan Institute of Technology</div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Code</th>
+          <th>Subject</th>
+          <th class="num">Max Marks</th>
+          <th class="num">Pass Marks</th>
+          <th class="num">Marks Obtained</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody id="marks-body"></tbody>
+    </table>
+    <div>
+        <div class="summary-item"><strong>Total Marks:</strong> <span id="total-obtained">0</span> / <span id="total-max">0</span></div>
+      <div class="summary-item"><strong>Percentage:</strong> <span id="percentage">0.00%</span></div>
+      <div class="summary-item"><strong>Overall Grade:</strong> <span id="overall-grade">-</span></div>
+      <div class="summary-item"><strong>Result:</strong> <span id="result-status">-</span></div>
+    </div>
+
+    <div class="actions">
+      <button onclick="window.print()">Print Marksheet</button>
+    </div>
+  </div>
+</body>
+</html>

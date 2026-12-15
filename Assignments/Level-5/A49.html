@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;">customer feedback</h1>
+    <h2>Feedback Form</h2>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" name="name" required><br><br>
+        <label for="email">Email:</label>            
+        <br>
+        <input type="email" name="email" required><br><br>
+        <label for="feedback">Feedback:</label><br>
+        <textarea name="feedback" rows="5" cols="30" required></textarea><br><br>
+        <p>Rate us: <input type="radio" name="score" value="good"> Good <input type="radio" name="score" value="poor"> Poor</p>
+        <p>Notes:<br> <textarea name="notes"></textarea></p>
+        <button type="submit">Submit Feedback</button>
+    </form>
+</body>
+</html>

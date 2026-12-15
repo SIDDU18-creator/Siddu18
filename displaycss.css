@@ -1,0 +1,21 @@
+.container{
+    background-color: aqua;
+    margin: 40px;
+    display: grid;
+    grid-template-rows: ;
+    display: inline-block;
+}
+.header{
+    background-color: blanchedalmond;
+    justify-content: center;
+}
+.main{
+    background-color: black;
+    display: inline-block;
+    align-items: center;
+}
+.footer{
+    background-color: blue;
+    justify-content: center;
+    align-items: center;
+}
