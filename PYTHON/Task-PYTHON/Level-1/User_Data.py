@@ -1,0 +1,5 @@
+name=input("enter a name:")
+age=int(input("enter the age:"))
+print("Hello, welcome ")
+print(name)
+print(age)

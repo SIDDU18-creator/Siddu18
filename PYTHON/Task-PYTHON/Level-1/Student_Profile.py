@@ -1,0 +1,12 @@
+name=input("Enter Name:")
+age=int(input("Enter Age:"))
+Pin=input("Enter Pin:")
+Marks=int(input("Enter Marks:"))
+percentage=float(input("Enter percentage:"))
+boolen=True
+print(name)
+print(age)
+print(Pin)
+print(Marks)
+print(percentage)
+print(boolen)

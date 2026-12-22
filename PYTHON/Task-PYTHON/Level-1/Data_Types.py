@@ -1,0 +1,12 @@
+name=str(input("Enter name :"))
+roll_no=int(input("Enter roll no:"))
+percentage=float(input("Enter percentage:"))
+boolean=True
+print("Name:",name)
+print(type(name))
+print("Roll No:",roll_no)
+print(type(roll_no))
+print("Percentage:",percentage)
+print(type(percentage))
+print("Pass:",boolean)
+print(type(boolean))
